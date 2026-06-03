@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>業務AIエージェントの本番化・評価・監視・オンプレ導入支援</title>
+<meta name="description" content="PoC止まりの業務AIエージェント/RAGを、評価・監視・本番運用まで一気通貫で。オンプレ・ローカルLLM対応。" />
+<style>
+  :root{--bg:#0b1020;--panel:#121a33;--ink:#e8ecf6;--mut:#9fb0d0;--accent:#5b8cff;--accent2:#36d39a;--line:#22304f}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  header{padding:72px 0 40px;text-align:center}
+  .tag{display:inline-block;font-size:13px;color:var(--accent2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;margin-bottom:20px}
+  h1{font-size:32px;line-height:1.4;margin:0 0 16px}
+  h1 .hl{color:var(--accent)}
+  .lead{color:var(--mut);font-size:17px;margin:0 auto 28px;max-width:660px}
+  .cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:14px 28px;border-radius:12px;font-size:16px}
+  .cta.secondary{background:transparent;color:var(--ink);border:1px solid var(--line);margin-left:10px}
+  section{padding:36px 0;border-top:1px solid var(--line)}
+  h2{font-size:22px;margin:0 0 18px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:680px){.grid{grid-template-columns:1fr}.cta.secondary{margin:12px 0 0;display:block;text-align:center}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{margin:0 0 8px;font-size:16px;color:var(--accent2)}
+  .card p{margin:0;color:var(--mut);font-size:14px}
+  ul.pain{list-style:none;padding:0;margin:0}
+  ul.pain li{padding:10px 0 10px 28px;position:relative;color:var(--mut)}
+  ul.pain li::before{content:"✗";color:#ff6b6b;position:absolute;left:0;font-weight:700}
+  .price{display:flex;gap:16px;flex-wrap:wrap}
+  .price .p{flex:1;min-width:200px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .price .p .amt{font-size:22px;font-weight:800;color:var(--ink)}
+  .proof{color:var(--mut);font-size:14px}
+  .proof a{color:var(--accent)}
+  footer{padding:48px 0 64px;text-align:center;color:var(--mut);font-size:13px}
+  .center{text-align:center}
+  code{background:#0d1430;border:1px solid var(--line);border-radius:6px;padding:1px 6px;color:#cfe0ff;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="tag">業務AIエージェント／RAG ＋ LLMOps</span>
+    <h1>「PoCは動いた。でも<span class="hl">本番に出せない</span>」<br/>を終わらせる。</h1>
+    <p class="lead">業務AIエージェント・RAGを、<b>評価・監視・本番運用</b>まで一気通貫で設計します。
+    ローカルLLM／オンプレ対応で、データを外に出さない導入も可能。</p>
+    <a class="cta" href="#contact">無料相談・ウェイトリストに登録</a>
+    <a class="cta secondary" href="https://github.com/NJersyHiro/local-ai-agent-starter" target="_blank" rel="noopener">実装サンプルを見る</a>
+  </header>
+
+  <section>
+    <h2>こんな状態で止まっていませんか</h2>
+    <ul class="pain">
+      <li>精度が上がらない・<b>良し悪しを数値で言えない</b></li>
+      <li>運用したら<b>コストがいくらか読めない</b></li>
+      <li>PoCは動くが<b>監視も改善サイクルも無く本番に出せない</b></li>
+      <li>データを外部AIに送れず（権限分離・監査）、<b>オンプレで詰まっている</b></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>提供すること</h2>
+    <div class="grid">
+      <div class="card"><h3>導入支援（PoC→本番化）</h3><p>業務AIエージェント／RAGの設計・評価設計・監視導入・本番デプロイまで。要件定義から伴走。</p></div>
+      <div class="card"><h3>月額保守（継続改善）</h3><p>稼働監視・RAG精度の継続改善・プロンプト評価・コスト/レイテンシ監視・モデル更新追従。</p></div>
+      <div class="card"><h3>評価パイプライン</h3><p>Ragas等で精度を数値化。「改善前後を数字で語れる」状態に。評価そのものの信頼性も設計。</p></div>
+      <div class="card"><h3>オンプレ／ローカルLLM</h3><p>Ollama等でデータを外に出さない構成。権限分離・監査要件の厳しい現場にも対応。</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>料金の目安</h2>
+    <div class="price">
+      <div class="p"><div class="amt">導入支援 30〜50万円〜</div><p class="proof">PoC→本番化の初期構築（規模により）</p></div>
+      <div class="p"><div class="amt">月額保守 15／30／50万円</div><p class="proof">監視・評価・継続改善のプラン制</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>なぜ私か</h2>
+    <p class="proof">
+    生成AI基盤（Kubernetes/OpenShift）から、業務AIエージェント（LangChain/RAG/Azure AI Search）、
+    LLM評価（音声採点の指標設計）まで、設計〜本番運用の実績。<br/>
+    「PoC止まりにしない」考え方を実装で公開しています →
+    <a href="https://github.com/NJersyHiro/local-ai-agent-starter" target="_blank" rel="noopener">local-ai-agent-starter</a>
+    （LangGraph＋MCP＋RAG＋評価、ローカルLLMで動作）。
+    </p>
+  </section>
+
+  <section id="contact" class="center">
+    <h2>無料相談・ウェイトリスト</h2>
+    <p class="lead">現状（使っているAI・困りごと）を15分お聞かせください。売り込みはしません。</p>
+    <a class="cta" href="mailto:th1khse@gmail.com?subject=%E6%A5%AD%E5%8B%99AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E5%B0%8E%E5%85%A5%E3%81%AE%E7%9B%B8%E8%AB%87&body=%E2%96%A0%E4%BC%9A%E7%A4%BE%2F%E9%83%A8%E7%BD%B2%EF%BC%9A%0A%E2%96%A0%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8BAI%2F%E6%AE%B5%E9%9A%8E%EF%BC%88PoC%2F%E6%9C%AC%E7%95%AA%EF%BC%89%EF%BC%9A%0A%E2%96%A0%E5%9B%B0%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%EF%BC%88%E7%B2%BE%E5%BA%A6%2F%E3%82%B3%E3%82%B9%E3%83%88%2F%E9%81%8B%E7%94%A8%EF%BC%89%EF%BC%9A%0A%E2%96%A0%E5%B8%8C%E6%9C%9B%E6%97%A5%E6%99%82%EF%BC%9A">メールで相談する</a>
+    <p class="proof" style="margin-top:18px">または直接: <code>th1khse@gmail.com</code></p>
+  </section>
+
+  <footer>
+    © 2026 Hiromichi Yamamoto ・ 業務AIエージェント／RAG／LLMOps 導入支援
+  </footer>
+
+</div>
+</body>
+</html>
